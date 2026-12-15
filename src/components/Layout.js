@@ -14,6 +14,7 @@ const TemplateWrapper = ({ children }) => {
         <html lang="ja" data-theme="light" />
         <title>{title}</title>
         <meta name="description" content={description} />
+        <meta name="color-scheme" content="only light" />
 
         <link
           rel="apple-touch-icon"
