@@ -1,6 +1,6 @@
 ---
 templateKey: blog-post
-title: OEGlobal理事会の新体制が発表されました ― 継続と刷新
+title: OEGlobal理事会の新体制が発表されました
 date: 2026-12-15T10:00:00.000+09:00
 featuredpost: false
 featuredimage: /img/oe-japan-logo.png
@@ -11,8 +11,6 @@ tags:
   - OEJapan
   - 国際連携
 ---
-
-# OEGlobal理事会の新体制が発表されました ― 継続と刷新
 
 **世界のオープンエデュケーションを支える理事会が、新しいメンバーとともに次のステージへ！**
 
