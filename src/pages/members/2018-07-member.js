@@ -364,7 +364,7 @@ const Member2018 = () => (
                     Asuka Academy
                   </a>
                   <img
-                    class="aligncenter wp-image-149"
+                    className="aligncenter wp-image-149"
                     src="/img/JOCW/emblem/Aska-Academy.png"
                     alt=""
                     width="78"
