@@ -12,7 +12,7 @@ const Member2018 = () => (
           <table border="1" width="750">
             <tbody>
               <tr>
-                <th scope="col" align="center" valign="middle" width="120">
+                <th scope="col" align="center" vAlign="middle" width="120">
                   大学名
                 </th>
                 <th scope="col">大学紹介</th>
@@ -21,7 +21,7 @@ const Member2018 = () => (
                 </th>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle" width="120">
+                <th scope="row" align="center" vAlign="middle" width="120">
                   <a href="http://ocw.osaka-u.ac.jp/">大阪大学</a>
                   <p> </p>
                   <p>
@@ -44,7 +44,7 @@ const Member2018 = () => (
                 <td width="55">幹事</td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle" width="120">
+                <th scope="row" align="center" vAlign="middle" width="120">
                   <a href="http://ocw.kyushu-u.ac.jp/">九州大学</a>
                   <p> </p>
                   <p>
@@ -67,7 +67,7 @@ const Member2018 = () => (
                 <td width="55">幹事</td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle" width="120">
+                <th scope="row" align="center" vAlign="middle" width="120">
                   <a href="http://ocw.kyoto-u.ac.jp/">京都大学</a>
                   <p> </p>
                   <p>
@@ -90,7 +90,7 @@ const Member2018 = () => (
                 <td width="55">幹事</td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle">
+                <th scope="row" align="center" vAlign="middle">
                   <a href="http://www.kumamoto-u.ac.jp/">熊本大学</a>
                   <p> </p>
                   <p>
@@ -116,7 +116,7 @@ const Member2018 = () => (
                 <td> </td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle">
+                <th scope="row" align="center" vAlign="middle">
                   <a href="http://www.icu.ac.jp/">国際基督教大学</a>
                   <p> </p>
                   <p>
@@ -142,7 +142,7 @@ const Member2018 = () => (
                 <td> </td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle">
+                <th scope="row" align="center" vAlign="middle">
                   <a href="http://www.erp.sophia.ac.jp/Projects/ocw/index.html">
                     上智大学
                   </a>
@@ -174,7 +174,7 @@ const Member2018 = () => (
                 <td> </td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle" width="120">
+                <th scope="row" align="center" vAlign="middle" width="120">
                   <a href="http://ocw.tsukuba.ac.jp/">筑波大学</a>
                   <p> </p>
                   <p>
@@ -197,7 +197,7 @@ const Member2018 = () => (
                 <td width="55"> </td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle" width="120">
+                <th scope="row" align="center" vAlign="middle" width="120">
                   <a href="http://www.ocw.titech.ac.jp/index.php?lang=JA">
                     東京工業大学
                   </a>
@@ -223,7 +223,7 @@ const Member2018 = () => (
                 <td width="55">幹事</td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle" width="120">
+                <th scope="row" align="center" vAlign="middle" width="120">
                   <a href="http://ocw.u-tokyo.ac.jp/">東京大学</a>
                   <p> </p>
                   <p>
@@ -247,7 +247,7 @@ const Member2018 = () => (
                 <td width="55">幹事</td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle" width="120">
+                <th scope="row" align="center" vAlign="middle" width="120">
                   <a href="http://ocw.nagoya-u.jp/">名古屋大学</a>
                   <p> </p>
                   <p>
@@ -273,7 +273,7 @@ const Member2018 = () => (
                 <td width="55">幹事</td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle" width="120">
+                <th scope="row" align="center" vAlign="middle" width="120">
                   <a href="http://ocw.hokudai.ac.jp/">北海道大学</a>
                   <p> </p>
                   <p>
@@ -296,7 +296,7 @@ const Member2018 = () => (
                 <td width="55">幹事</td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle">
+                <th scope="row" align="center" vAlign="middle">
                   <a href="https://vod.ouj.ac.jp/view/ouj/#/navi/vod">
                     放送大学
                   </a>
@@ -314,14 +314,14 @@ const Member2018 = () => (
                     </a>
                   </p>
                 </th>
-                <td align="left" valign="top">
+                <td align="left" vAlign="top">
                   放送大学は、1983年放送大学学園（文部科学省・総務省所管）によって設置された正規の通信制大学です。所定の単位を修得することで、大学卒業資格（学士号・修士号）を取得可能です。放送大学では、放送（テレビとラジオ）、印刷教材、インターネット等を用いて遠隔教育を実現します。生涯学習の中核的機関である放送大学では、学びたい人すべてに門戸が開かれており、いつでもどこでも学習できる環境が整えられています。また、全都道府県・57ヶ所にある学習センター・サテライトスペースでは、「面接授業」（スクーリング）を行うほか、授業のDVD視聴、学生間の交流など、学生支援の場としても活用されています。これまでに110万人以上もの人々が学び、現在も、8万人を超える方々が在籍しています。放送大学の正式英語名称は、the
                   Open University of Japanです。
                 </td>
                 <td>監事</td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle" width="120">
+                <th scope="row" align="center" vAlign="middle" width="120">
                   <a href="http://www.waseda.jp/ocw/indexj.html">早稲田大学</a>
                   <p> </p>
                   <p>
@@ -359,7 +359,7 @@ const Member2018 = () => (
                 </th>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle" width="120">
+                <th scope="row" align="center" vAlign="middle" width="120">
                   <a href="https://www.asuka-academy.com/index.html">
                     Asuka Academy
                   </a>
@@ -381,7 +381,7 @@ const Member2018 = () => (
                 <td> </td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle">
+                <th scope="row" align="center" vAlign="middle">
                   <a href="http://www.kwansei.ac.jp/index.html">関西学院大学</a>
                   <p> </p>
                   <p>
@@ -407,7 +407,7 @@ const Member2018 = () => (
                 <td> </td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle">
+                <th scope="row" align="center" vAlign="middle">
                   <a href="http://creativecommons.jp/">
                     クリエイティブ・コモンズ・ジャパン
                   </a>
@@ -436,7 +436,7 @@ const Member2018 = () => (
                 <td> </td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle" width="120">
+                <th scope="row" align="center" vAlign="middle" width="120">
                   <a href="http://www.cccties.org/">
                     サイバーキャンパスコンソーシアムTIES
                   </a>
@@ -469,7 +469,7 @@ const Member2018 = () => (
                 </th>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle">
+                <th scope="row" align="center" vAlign="middle">
                   <a href="http://www.uchida.co.jp/">株式会社内田洋行</a>
                   <p> </p>
                   <p>
@@ -496,7 +496,7 @@ const Member2018 = () => (
                 <td>特別賛助会員</td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle" height="151">
+                <th scope="row" align="center" vAlign="middle" height="151">
                   <a href="https://www.scsk.jp/">SCSK株式会社</a>
                   <p> </p>
                   <p>
@@ -512,7 +512,7 @@ const Member2018 = () => (
                     </a>
                   </p>
                 </th>
-                <td align="left" valign="top">
+                <td align="left" vAlign="top">
                   SCSKは2019年度に創立50周年を迎えます。
                   <br />
                   半世紀におよぶ長年の経験と多くの知見をもとに、ITサービスのプロフェッショナル集団として、お客様の視点に立ち、最適な解決策を実現し、戦略的ITパートナーとして企業価値向上や社会課題の解決に貢献していきます。
@@ -520,7 +520,7 @@ const Member2018 = () => (
                 <td> </td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle">
+                <th scope="row" align="center" vAlign="middle">
                   <a href="http://www.cmscom.jp/">
                     株式会社CMSコミュニケーションズ
                   </a>
@@ -547,7 +547,7 @@ const Member2018 = () => (
                 <td> </td>
               </tr>
               <tr>
-                <th scope="row" align="center" valign="middle">
+                <th scope="row" align="center" vAlign="middle">
                   <a href="http://www.digital-knowledge.co.jp/">
                     株式会社デジタル・ナレッジ
                   </a>
@@ -565,7 +565,7 @@ const Member2018 = () => (
                     </a>
                   </p>
                 </th>
-                <td align="left" valign="top">
+                <td align="left" vAlign="top">
                   株式会社デジタル・ナレッジの事業コンセプトは、インターネットを通じて情報・知識の流通をより効率的かつ効果的にすることであり、より良い知識社会の実現に貢献することです。
                   <p> </p>
                   <p>

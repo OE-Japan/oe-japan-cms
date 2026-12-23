@@ -1,0 +1,15 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Open Education Japan//OEGlobal 2028//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:oeglobal2028-nagoya@oejapan.org
+DTSTAMP:20261223T000000Z
+DTSTART;VALUE=DATE:20281122
+DTEND;VALUE=DATE:20281125
+SUMMARY:Open Education Global Conference 2028
+LOCATION:Nagoya Congress Center, Nagoya, Japan
+DESCRIPTION:Hosted by Open Education Japan. Preliminary conference announcement. Program and registration details to follow.
+URL:https://oejapan.org/oeglobal-conference-2028/
+END:VEVENT
+END:VCALENDAR
