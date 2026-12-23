@@ -56,7 +56,9 @@ const Footer = class extends React.Component {
                       </Link>
                       <Link className="navbar-item" to="/search">
                         Search
-                      </Link>
+                      </Link><br />
+                     <a className="navbar-item" title="OEGlobal 2028 in Japan" href="/oeglobal2028/">
+                        OEGlobal 2028 in Japan</a>
                     </li>
                     {/*                     <li>
                       <Link className="navbar-item" to="/contact">
@@ -94,7 +96,7 @@ const Footer = class extends React.Component {
                 </a>
                  */}
                 <a
-                  titel="Github"
+                  title="Github"
                   href="https://github.com/OE-Japan/oe-japan-cms"
                   target="_blank"
                   rel="noopener noreferrer"

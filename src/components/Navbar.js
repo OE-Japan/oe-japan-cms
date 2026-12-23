@@ -76,6 +76,8 @@ const Navbar = class extends React.Component {
               <Link className="navbar-item" to="/search">
                 Search
               </Link>
+              <a className="navbar-item" title="OEGlobal 2028 in Japan" href="/oeglobal2028/">
+              OEGlobal 2028 in Japan</a>
             </div>
           </div>
         </div>
