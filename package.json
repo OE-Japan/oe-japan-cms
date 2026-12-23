@@ -39,7 +39,8 @@
   "scripts": {
     "clean": "gatsby clean",
     "start": "npm run develop",
-    "build": "gatsby clean && gatsby build && gatsby serve",
+    "build": "gatsby clean && gatsby build",
+    "serve": "gatsby clean && gatsby build && gatsby serve",    
     "develop": "npm run clean && gatsby develop",
     "format": "prettier --trailing-comma es5 --no-semi --single-quote --write \"{gatsby-*.js,src/**/*.js}\"",
     "package update w/o react,react-dom": "ncu -u -x react,react-dom,sass && rm -rf node_modules yarn.lock package.lock && npm install && npm run build",
